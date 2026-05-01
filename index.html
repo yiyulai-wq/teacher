@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>李雅慧｜個人電子名片</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Noto Sans TC', sans-serif;
+    background: #FFCCCC;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 整體容器 */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* 卡片設計 */
+.card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* 基本資訊區 */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #FFDD55;
+}
+
+.info h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #B088FF;
+}
+
+.info h2 {
+    margin: 5px 0;
+    font-size: 20px;
+}
+
+.info p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* Logo */
+.logo {
+    margin-left: auto;
+}
+
+.logo img {
+    width: 100px;
+}
+
+/* CTA 按鈕 */
+.cta {
+    text-align: center;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #FFDD55;
+    color: #333;
+    font-size: 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #ffcc00;
+    transform: translateY(-2px);
+}
+
+/* 加值資訊 */
+.extra {
+    text-align: center;
+}
+
+.qrcode {
+    width: 150px;
+    margin-top: 10px;
+}
+
+/* 響應式 */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo {
+        margin: 10px 0;
+    }
+
+    .info h1 {
+        font-size: 26px;
+    }
+
+    .button {
+        font-size: 16px;
+        padding: 12px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- 基本資訊 -->
+    <div class="card header">
+        <img src="profile.png" alt="個人頭像" class="profile-img">
+
+        <div class="info">
+            <h1>李雅慧</h1>
+            <h2>教授</h2>
+            <p>國立中正大學 成人及繼續教育學系</p>
+            <p>📞 05-272-0411 (36122)</p>
+            <p>✉️ yahuilee@ccu.edu.tw</p>
+        </div>
+
+        <div class="logo">
+            <img src="logo.png" alt="公司Logo">
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="card cta">
+        <h2>✨ 查看我的專業內容</h2>
+        <a href="https://cyiaace.ccu.edu.tw/p/404-1243-30584.php?Lang=zh-tw" class="button" target="_blank">
+            查看作品集
+        </a>
+    </div>
+
+    <!-- 加值資訊 -->
+    <div class="card extra">
+        <h2>💡 掃描 QR Code 或造訪部落格</h2>
+        <img src="qrcode.png" alt="QR Code" class="qrcode">
+        <p>
+            <a href="https://cyiaace.ccu.edu.tw/p/404-1243-30584.php?Lang=zh-tw" target="_blank">
+                前往部落格
+            </a>
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
